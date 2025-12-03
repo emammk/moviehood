@@ -352,7 +352,7 @@ document.getElementById("mail").addEventListener("submit", function (event) {
      emailjs
         .send("service_lj459iy", "template_cwpyqol", data)
         .then((res) => {
-            alert("seccuss");
+            alert("success");
             document.getElementById("mail").reset();
         })
         .catch((error) => {

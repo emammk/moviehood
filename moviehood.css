@@ -123,6 +123,7 @@ header {
     bottom: 0;
     padding: 1rem;
     max-height: 100%;
+    overflow-y: auto;
     transform: translateY(101%);
     transition: 0.5s ease-in;
 
@@ -130,6 +131,10 @@ header {
 .movie:hover .overview{
     transform: rotateY(0);
 }
+.overview::-webkit-scrollbar {
+  width: 6px;              /*  smaller width */
+} 
+
 .overview h4,p{
     background-color: var(--sub-color);
 }
